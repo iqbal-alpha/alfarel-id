@@ -202,6 +202,25 @@ export const PhilosophyFooterSection = () => {
             <span>BALI & JAKARTA, INDONESIA</span>
           </div>
         </div>
+
+        <div style={{ marginTop: '1.25rem', textAlign: 'right' }}>
+          <a
+            href="https://alfa-studio.web.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              fontSize: '0.625rem',
+              letterSpacing: '0.08em',
+              color: 'rgba(255, 255, 255, 0.22)',
+              textDecoration: 'none',
+              transition: 'color 0.2s ease'
+            }}
+            onMouseEnter={(e) => { e.currentTarget.style.color = 'rgba(255, 255, 255, 0.55)'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.color = 'rgba(255, 255, 255, 0.22)'; }}
+          >
+            alfa-studio.web.id
+          </a>
+        </div>
       </div>
 
       <style>{`
